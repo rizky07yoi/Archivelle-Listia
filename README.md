@@ -76,14 +76,6 @@ Jika perintah `python` tidak dikenali di Windows, gunakan:
 py main.py
 ```
 
-### 3. Jalankan pengujian
-
-Untuk menjalankan pengujian yang tersedia:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
 ## Pembagian Tugas Tim
 
 | Anggota | Tanggung jawab |
