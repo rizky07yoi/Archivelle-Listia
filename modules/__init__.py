@@ -1,1 +1,1 @@
-"""CAMPUS360 feature modules."""
+"""Archivelle-Listia feature modules."""
