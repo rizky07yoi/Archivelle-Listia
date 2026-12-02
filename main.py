@@ -1,4 +1,4 @@
-"""CAMPUS360 - Student Academic Management System."""
+"""Archivelle-Listia - Student Academic Management System."""
 from database import initialize_database, get_connection
 from modules.students import student_menu
 from modules.schedule import schedule_menu
@@ -9,7 +9,7 @@ from modules.attendance import attendance_menu
 
 def show_main_menu():
     print("\n" + "=" * 48)
-    print("       CAMPUS360 - ACADEMIC MANAGEMENT")
+    print("       Archivelle-Listia - ACADEMIC MANAGEMENT")
     print("=" * 48)
     print("1. Student Management")
     print("2. Schedule Management")
@@ -34,7 +34,7 @@ def main():
             show_main_menu()
             choice = input("Select menu: ").strip()
             if choice == "0":
-                print("Thank you for using CAMPUS360.")
+                print("Thank you for using Archivelle-Listia.")
                 break
             action = actions.get(choice)
             if action:
