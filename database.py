@@ -4,7 +4,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 DATABASE_DIR = BASE_DIR / "database"
-DATABASE_PATH = DATABASE_DIR / "campus360.db"
+DATABASE_PATH = DATABASE_DIR / "Archivelle-Listia.db"
 
 
 def get_connection():
