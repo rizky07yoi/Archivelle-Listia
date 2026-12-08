@@ -28,6 +28,7 @@ Proyek ini menggunakan pustaka bawaan Python sehingga tidak memerlukan instalasi
 
 ## Struktur Proyek
 
+```text
 Archivelle-Listia/
 ├── main.py
 ├── database.py
@@ -46,6 +47,7 @@ Archivelle-Listia/
 │   └── attendance.py
 └── tests/
     └── test_grades.py
+```
 
 
 ## Pembagian Tugas 6 Anggota
