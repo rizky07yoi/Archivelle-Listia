@@ -15,3 +15,35 @@ Archivelle Listia adalah aplikasi berbasis terminal untuk membantu pengelolaan i
 | Manajemen Tugas | Mencatat tugas, tenggat waktu, dan status pengerjaan. |
 | Manajemen Nilai | Mencatat nilai, mengonversi nilai ke huruf, dan menghitung rata-rata. |
 | Manajemen Kehadiran | Mencatat kehadiran dan melihat ringkasan absensi. |
+
+## Teknologi
+
+- Bahasa pemrograman: Python 3.10+
+- Database: SQLite
+- Version control: Git dan GitHub
+
+Proyek ini menggunakan pustaka bawaan Python sehingga tidak memerlukan instalasi package tambahan.
+
+---
+
+## Struktur Proyek
+
+text
+Archivelle-Listia/
+├── main.py
+├── database.py
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── database/
+│   └── .gitkeep
+├── modules/
+│   ├── __init__.py
+│   ├── common.py
+│   ├── students.py
+│   ├── schedule.py
+│   ├── assignments.py
+│   ├── grades.py
+│   └── attendance.py
+└── tests/
+    └── test_grades.py
