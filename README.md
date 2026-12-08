@@ -82,3 +82,25 @@ py main.py
 
 
 ---
+
+## Aturan Kolaborasi GitHub
+
+Setiap anggota wajib:
+
+1. Menggunakan akun GitHub masing-masing.
+2. Mengerjakan fitur sesuai pembagian tugas.
+3. Membuat branch sendiri untuk setiap fitur.
+4. Melakukan commit setelah menyelesaikan perubahan.
+5. Melakukan push ke repository GitHub.
+6. Mengajukan Pull Request untuk menggabungkan kode.
+
+### Pembagian Branch
+
+| Anggota | Nama Branch |
+|---|---|
+| 1 | feature/menu-utama |
+| 2 | feature/database |
+| 3 | feature/manajemen-mahasiswa |
+| 4 | feature/manajemen-jadwal |
+| 5 | feature/manajemen-tugas |
+| 6 | feature/nilai-kehadiran |
