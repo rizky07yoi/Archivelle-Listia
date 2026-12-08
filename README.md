@@ -54,12 +54,12 @@ Archivelle-Listia/
 
 | Anggota | Tanggung Jawab | File |
 |---|---|---|
-| Anggota 1 | Membuat menu utama, mengintegrasikan seluruh modul, dan dokumentasi | main.py, README.md |
-| Anggota 2 | Mengembangkan database dan fungsi umum | database.py, modules/common.py |
-| Anggota 3 | Mengembangkan fitur Manajemen Mahasiswa | modules/students.py |
-| Anggota 4 | Mengembangkan fitur Manajemen Jadwal | modules/schedule.py |
-| Anggota 5 | Mengembangkan fitur Manajemen Tugas | modules/assignments.py |
-| Anggota 6 | Mengembangkan fitur Manajemen Nilai dan Kehadiran serta pengujian | modules/grades.py, modules/attendance.py, tests/test_grades.py |
+| Wycliffe Rizky Ismaya| Membuat menu utama, mengintegrasikan seluruh modul, dan dokumentasi | main.py, README.md |
+| Ida Bagus Daniel| Mengembangkan Kehadiran serta pengujian | modules/attendance.py |
+| Andrew Ricardo Gunawan| Mengembangkan fitur Manajemen Mahasiswa | modules/students.py |
+| Greatly Debora Moniung| Mengembangkan fitur Manajemen Jadwal | modules/schedule.py |
+| Dixifrio Injilio Putera Mantiri| Mengembangkan fitur Manajemen Tugas | modules/assignments.py |
+| Andrew Ricardo Gunawan| Mengembangkan fitur Manajemen Nilai | modules/grades.py,  modules/attendance.py, tests/test_grades.py |
 
 Setiap anggota bertanggung jawab terhadap bagian masing-masing dan wajib melakukan commit menggunakan akun GitHub pribadi.
 
