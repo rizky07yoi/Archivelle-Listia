@@ -151,3 +151,25 @@ Setelah itu, buat Pull Request melalui GitHub.
 - Anggota 6: `feat: implement grade and attendance management`
 
 ---
+
+## Alur Integrasi
+
+1. Anggota 1 membuat repository GitHub dan mengundang lima anggota lainnya.
+2. Semua anggota melakukan clone repository.
+3. Setiap anggota mengerjakan bagian masing-masing pada branch terpisah.
+4. Setiap anggota melakukan commit dan push.
+5. Anggota mengajukan Pull Request.
+6. Anggota 1 memeriksa dan menggabungkan perubahan.
+7. Semua anggota mengambil pembaruan terbaru dari branch utama.
+
+*Catatan:* Setiap anggota harus benar-benar mengerjakan dan mengirim perubahan sendiri agar riwayat kontribusi GitHub mencerminkan pekerjaan masing-masing.
+
+---
+
+## Catatan
+
+Archivelle Listia merupakan proyek pembelajaran yang dapat dikembangkan lebih lanjut sesuai kebutuhan dan ketentuan tugas. Gunakan data contoh selama proses pengembangan dan pengujian.
+
+---
+
+Dikembangkan sebagai proyek kelompok untuk pembelajaran Python, database, dan kolaborasi menggunakan Git.
