@@ -104,3 +104,49 @@ Setiap anggota wajib:
 | 4 | feature/manajemen-jadwal |
 | 5 | feature/manajemen-tugas |
 | 6 | feature/nilai-kehadiran |
+
+### Contoh Perintah Git
+
+Clone repository:
+
+bash
+git clone URL_REPOSITORY
+cd Archivelle-Listia
+
+
+Membuat branch:
+
+bash
+git checkout -b feature/nama-fitur
+
+
+Menambahkan perubahan:
+
+bash
+git add .
+
+
+Melakukan commit:
+
+bash
+git commit -m "feat: menambahkan fitur mahasiswa"
+
+
+Mengirim perubahan ke GitHub:
+
+bash
+git push -u origin feature/nama-fitur
+
+
+Setelah itu, buat Pull Request melalui GitHub.
+
+### Contoh Commit Setiap Anggota
+
+- Anggota 1: feat: create main menu
+- Anggota 2: feat: implement database connection
+- Anggota 3: feat: implement student management
+- Anggota 4: feat: implement schedule management
+- Anggota 5: feat: implement assignment management
+- Anggota 6: feat: implement grade and attendance management
+
+---
