@@ -71,14 +71,15 @@ Pastikan Python versi 3.10 atau lebih baru sudah terpasang.
 
 Jalankan aplikasi melalui terminal:
 
-bash
+```bash
 python main.py
+```
 
+Jika menggunakan Windows dan perintah `python` tidak dikenali:
 
-Jika menggunakan Windows dan perintah python tidak dikenali:
-
-bash
+```bash
 py main.py
+```
 
 
 ---
@@ -109,44 +110,44 @@ Setiap anggota wajib:
 
 Clone repository:
 
-bash
+```bash
 git clone URL_REPOSITORY
 cd Archivelle-Listia
-
+```
 
 Membuat branch:
 
-bash
+```bash
 git checkout -b feature/nama-fitur
-
+```
 
 Menambahkan perubahan:
 
-bash
+```bash
 git add .
-
+```
 
 Melakukan commit:
 
-bash
+```bash
 git commit -m "feat: menambahkan fitur mahasiswa"
-
+```
 
 Mengirim perubahan ke GitHub:
 
-bash
+```bash
 git push -u origin feature/nama-fitur
-
+```
 
 Setelah itu, buat Pull Request melalui GitHub.
 
 ### Contoh Commit Setiap Anggota
 
-- Anggota 1: feat: create main menu
-- Anggota 2: feat: implement database connection
-- Anggota 3: feat: implement student management
-- Anggota 4: feat: implement schedule management
-- Anggota 5: feat: implement assignment management
-- Anggota 6: feat: implement grade and attendance management
+- Anggota 1: `feat: create main menu`
+- Anggota 2: `feat: implement database connection`
+- Anggota 3: `feat: implement student management`
+- Anggota 4: `feat: implement schedule management`
+- Anggota 5: `feat: implement assignment management`
+- Anggota 6: `feat: implement grade and attendance management`
 
 ---
