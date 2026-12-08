@@ -56,7 +56,7 @@ Archivelle-Listia/
 |---|---|---|
 | Wycliffe Rizky Ismaya| Membuat menu utama, mengintegrasikan seluruh modul, dan dokumentasi | main.py, README.md |
 | Ida Bagus Daniel| Mengembangkan Kehadiran serta pengujian | modules/attendance.py |
-| Andrew Ricardo Gunawan| Mengembangkan fitur Manajemen Mahasiswa | modules/students.py |
+| Andrew Aurellio Gabriel Kaluase| Mengembangkan fitur Manajemen Mahasiswa | modules/students.py |
 | Greatly Debora Moniung| Mengembangkan fitur Manajemen Jadwal | modules/schedule.py |
 | Dixifrio Injilio Putera Mantiri| Mengembangkan fitur Manajemen Tugas | modules/assignments.py |
 | Andrew Ricardo Gunawan| Mengembangkan fitur Manajemen Nilai | modules/grades.py,  modules/attendance.py, tests/test_grades.py |
